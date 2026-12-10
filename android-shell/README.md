@@ -28,29 +28,26 @@
    （改动 `android-shell/**` 并推到 main 也会自动触发。）
 3. 跑完后在该次运行的 **Artifacts** 里下载：
    - `float-shell-debug` —— debug 签名，**下载即可直接安装**，日常自用选这个；
-   - `float-shell-release` —— 未配置签名密钥时是未签名包（装不了），配置后是正式签名包。
+   - `float-shell-release` —— 使用下方 Secrets 正式签名的 Release APK。
 
-### 正式签名（可选，想长期分发再做）
+### Release 正式签名
 
-本地生成一个密钥库（一次性）：
-
-```bash
-keytool -genkeypair -v -keystore shell.keystore -alias floatshell \
-  -keyalg RSA -keysize 2048 -validity 10000
-base64 -w0 shell.keystore   # 得到一长串 base64
-```
-
-在仓库 **Settings → Secrets and variables → Actions** 添加四个 Secret：
+准备好 `.jks` 密钥库及密码后，在仓库
+**Settings → Secrets and variables → Actions → Secrets** 添加四个 Secret：
 
 | Secret | 内容 |
 | --- | --- |
-| `SHELL_KEYSTORE_BASE64` | 上面 base64 输出 |
+| `SHELL_KEYSTORE_BASE64` | `.jks` 文件的完整 Base64 编码（单行） |
 | `SHELL_KEYSTORE_PASSWORD` | 密钥库密码 |
-| `SHELL_KEY_ALIAS` | `floatshell`（或你起的别名） |
+| `SHELL_KEY_ALIAS` | 密钥别名，例如 `floatshell` |
 | `SHELL_KEY_PASSWORD` | 密钥密码 |
 
-之后每次构建的 release 包即为已签名版。注意：debug 包和 release 包
-签名不同，互相覆盖安装前要先卸载旧的。
+四项均为必填；缺失时工作流会在构建前停止，不会上传未签名的 Release APK。
+构建后还会使用 `apksigner` 验证签名，验证通过才上传 Artifact。
+
+密钥库、Base64 编码及密码不得提交到仓库。请将 `.jks` 文件和密码离线备份到
+密码管理器或加密存储中；以后更新 APK 必须使用同一个密钥，否则用户无法覆盖安装。
+注意：debug 包和 release 包签名不同，互相覆盖安装前要先卸载旧的。
 
 ## 安装与首次设置
 

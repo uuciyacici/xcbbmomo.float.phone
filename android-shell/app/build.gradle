@@ -3,9 +3,18 @@ plugins {
     id 'org.jetbrains.kotlin.android'
 }
 
-// 签名：CI 里通过环境变量注入 keystore（见 android-shell/README.md）；
-// 没有配置时 release 构建产出未签名 APK，debug 构建始终可直接安装测试。
+// CI 将 SHELL_KEYSTORE_BASE64 解码为临时文件，再通过环境变量注入签名信息。
 def ksFile = System.getenv("SHELL_KEYSTORE_FILE")
+def signingEnvNames = ["SHELL_KEYSTORE_PASSWORD", "SHELL_KEY_ALIAS", "SHELL_KEY_PASSWORD"]
+if (ksFile) {
+    def missingSigningEnv = signingEnvNames.findAll { !System.getenv(it) }
+    if (missingSigningEnv) {
+        throw new GradleException("Missing signing environment variables: ${missingSigningEnv.join(', ')}")
+    }
+    if (!file(ksFile).isFile()) {
+        throw new GradleException("SHELL_KEYSTORE_FILE does not point to a file")
+    }
+}
 def siteUrl = (System.getenv("SHELL_SITE_URL") ?: "https://example.invalid").replaceAll('/+$', '')
 
 android {

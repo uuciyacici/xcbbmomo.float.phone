@@ -1,0 +1,221 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="app.floatphone.shell"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/workspace/android-shell/app/src/main/AndroidManifest.xml:4:5-67
+11-->/workspace/android-shell/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/workspace/android-shell/app/src/main/AndroidManifest.xml:5:5-79
+12-->/workspace/android-shell/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->/workspace/android-shell/app/src/main/AndroidManifest.xml:6:5-77
+13-->/workspace/android-shell/app/src/main/AndroidManifest.xml:6:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->/workspace/android-shell/app/src/main/AndroidManifest.xml:7:5-77
+14-->/workspace/android-shell/app/src/main/AndroidManifest.xml:7:22-74
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+15-->/workspace/android-shell/app/src/main/AndroidManifest.xml:8:5-87
+15-->/workspace/android-shell/app/src/main/AndroidManifest.xml:8:22-84
+16    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+16-->/workspace/android-shell/app/src/main/AndroidManifest.xml:9:5-81
+16-->/workspace/android-shell/app/src/main/AndroidManifest.xml:9:22-78
+17    <uses-permission android:name="android.permission.VIBRATE" />
+17-->/workspace/android-shell/app/src/main/AndroidManifest.xml:10:5-66
+17-->/workspace/android-shell/app/src/main/AndroidManifest.xml:10:22-63
+18    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+18-->/workspace/android-shell/app/src/main/AndroidManifest.xml:11:5-81
+18-->/workspace/android-shell/app/src/main/AndroidManifest.xml:11:22-78
+19    <!-- 通话按住说话/语音条录音、视频通话摄像头（WebView getUserMedia 需要壳侧转授） -->
+20    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+20-->/workspace/android-shell/app/src/main/AndroidManifest.xml:13:5-71
+20-->/workspace/android-shell/app/src/main/AndroidManifest.xml:13:22-68
+21    <uses-permission android:name="android.permission.CAMERA" />
+21-->/workspace/android-shell/app/src/main/AndroidManifest.xml:14:5-65
+21-->/workspace/android-shell/app/src/main/AndroidManifest.xml:14:22-62
+22
+23    <uses-feature
+23-->/workspace/android-shell/app/src/main/AndroidManifest.xml:15:5-85
+24        android:name="android.hardware.camera"
+24-->/workspace/android-shell/app/src/main/AndroidManifest.xml:15:19-57
+25        android:required="false" />
+25-->/workspace/android-shell/app/src/main/AndroidManifest.xml:15:58-82
+26    <uses-feature
+26-->/workspace/android-shell/app/src/main/AndroidManifest.xml:16:5-89
+27        android:name="android.hardware.microphone"
+27-->/workspace/android-shell/app/src/main/AndroidManifest.xml:16:19-61
+28        android:required="false" />
+28-->/workspace/android-shell/app/src/main/AndroidManifest.xml:16:62-86
+29
+30    <permission
+30-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.14.6/transforms/97fd33822b29fb4d03d8da54a0dc4f59/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+31        android:name="app.floatphone.shell.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.14.6/transforms/97fd33822b29fb4d03d8da54a0dc4f59/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.14.6/transforms/97fd33822b29fb4d03d8da54a0dc4f59/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="app.floatphone.shell.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.14.6/transforms/97fd33822b29fb4d03d8da54a0dc4f59/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.14.6/transforms/97fd33822b29fb4d03d8da54a0dc4f59/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+35
+36    <application
+36-->/workspace/android-shell/app/src/main/AndroidManifest.xml:18:5-63:19
+37        android:allowBackup="true"
+37-->/workspace/android-shell/app/src/main/AndroidManifest.xml:21:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.13.1] /root/.gradle/caches/8.14.6/transforms/97fd33822b29fb4d03d8da54a0dc4f59/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+39        android:extractNativeLibs="false"
+40        android:icon="@drawable/appicon"
+40-->/workspace/android-shell/app/src/main/AndroidManifest.xml:20:9-41
+41        android:label="@string/app_name"
+41-->/workspace/android-shell/app/src/main/AndroidManifest.xml:19:9-41
+42        android:supportsRtl="true"
+42-->/workspace/android-shell/app/src/main/AndroidManifest.xml:22:9-35
+43        android:theme="@style/Theme.FloatShell"
+43-->/workspace/android-shell/app/src/main/AndroidManifest.xml:24:9-48
+44        android:usesCleartextTraffic="false" >
+44-->/workspace/android-shell/app/src/main/AndroidManifest.xml:23:9-45
+45        <activity
+45-->/workspace/android-shell/app/src/main/AndroidManifest.xml:26:9-36:20
+46            android:name="app.floatphone.shell.MainActivity"
+46-->/workspace/android-shell/app/src/main/AndroidManifest.xml:27:13-41
+47            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize|uiMode"
+47-->/workspace/android-shell/app/src/main/AndroidManifest.xml:30:13-113
+48            android:exported="true"
+48-->/workspace/android-shell/app/src/main/AndroidManifest.xml:28:13-36
+49            android:launchMode="singleTask"
+49-->/workspace/android-shell/app/src/main/AndroidManifest.xml:29:13-44
+50            android:windowSoftInputMode="adjustResize" >
+50-->/workspace/android-shell/app/src/main/AndroidManifest.xml:31:13-55
+51            <intent-filter>
+51-->/workspace/android-shell/app/src/main/AndroidManifest.xml:32:13-35:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->/workspace/android-shell/app/src/main/AndroidManifest.xml:33:17-69
+52-->/workspace/android-shell/app/src/main/AndroidManifest.xml:33:25-66
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->/workspace/android-shell/app/src/main/AndroidManifest.xml:34:17-77
+54-->/workspace/android-shell/app/src/main/AndroidManifest.xml:34:27-74
+55            </intent-filter>
+56        </activity>
+57        <activity
+57-->/workspace/android-shell/app/src/main/AndroidManifest.xml:38:9-45:55
+58            android:name="app.floatphone.shell.IncomingCallActivity"
+58-->/workspace/android-shell/app/src/main/AndroidManifest.xml:39:13-49
+59            android:excludeFromRecents="true"
+59-->/workspace/android-shell/app/src/main/AndroidManifest.xml:41:13-46
+60            android:exported="false"
+60-->/workspace/android-shell/app/src/main/AndroidManifest.xml:40:13-37
+61            android:launchMode="singleInstance"
+61-->/workspace/android-shell/app/src/main/AndroidManifest.xml:42:13-48
+62            android:showWhenLocked="true"
+62-->/workspace/android-shell/app/src/main/AndroidManifest.xml:43:13-42
+63            android:theme="@style/Theme.FloatShell"
+63-->/workspace/android-shell/app/src/main/AndroidManifest.xml:45:13-52
+64            android:turnScreenOn="true" />
+64-->/workspace/android-shell/app/src/main/AndroidManifest.xml:44:13-40
+65
+66        <receiver
+66-->/workspace/android-shell/app/src/main/AndroidManifest.xml:47:9-49:40
+67            android:name="app.floatphone.shell.CallActionReceiver"
+67-->/workspace/android-shell/app/src/main/AndroidManifest.xml:48:13-47
+68            android:exported="false" />
+68-->/workspace/android-shell/app/src/main/AndroidManifest.xml:49:13-37
+69
+70        <service
+70-->/workspace/android-shell/app/src/main/AndroidManifest.xml:51:9-54:56
+71            android:name="app.floatphone.shell.PushService"
+71-->/workspace/android-shell/app/src/main/AndroidManifest.xml:52:13-40
+72            android:exported="false"
+72-->/workspace/android-shell/app/src/main/AndroidManifest.xml:53:13-37
+73            android:foregroundServiceType="dataSync" />
+73-->/workspace/android-shell/app/src/main/AndroidManifest.xml:54:13-53
+74
+75        <receiver
+75-->/workspace/android-shell/app/src/main/AndroidManifest.xml:56:9-62:20
+76            android:name="app.floatphone.shell.BootReceiver"
+76-->/workspace/android-shell/app/src/main/AndroidManifest.xml:57:13-41
+77            android:exported="true" >
+77-->/workspace/android-shell/app/src/main/AndroidManifest.xml:58:13-36
+78            <intent-filter>
+78-->/workspace/android-shell/app/src/main/AndroidManifest.xml:59:13-61:29
+79                <action android:name="android.intent.action.BOOT_COMPLETED" />
+79-->/workspace/android-shell/app/src/main/AndroidManifest.xml:60:17-79
+79-->/workspace/android-shell/app/src/main/AndroidManifest.xml:60:25-76
+80            </intent-filter>
+81        </receiver>
+82
+83        <provider
+83-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.14.6/transforms/a9a9d7b733a98d38fb7c672ee1d2e898/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+84            android:name="androidx.startup.InitializationProvider"
+84-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.14.6/transforms/a9a9d7b733a98d38fb7c672ee1d2e898/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+85            android:authorities="app.floatphone.shell.androidx-startup"
+85-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.14.6/transforms/a9a9d7b733a98d38fb7c672ee1d2e898/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+86            android:exported="false" >
+86-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.14.6/transforms/a9a9d7b733a98d38fb7c672ee1d2e898/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+87            <meta-data
+87-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.14.6/transforms/a9a9d7b733a98d38fb7c672ee1d2e898/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+88                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+88-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.14.6/transforms/a9a9d7b733a98d38fb7c672ee1d2e898/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+89                android:value="androidx.startup" />
+89-->[androidx.emoji2:emoji2:1.3.0] /root/.gradle/caches/8.14.6/transforms/a9a9d7b733a98d38fb7c672ee1d2e898/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+90            <meta-data
+90-->[androidx.lifecycle:lifecycle-process:2.6.2] /root/.gradle/caches/8.14.6/transforms/c7d401f03c89a714d52eebe453bc1733/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+91                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+91-->[androidx.lifecycle:lifecycle-process:2.6.2] /root/.gradle/caches/8.14.6/transforms/c7d401f03c89a714d52eebe453bc1733/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+92                android:value="androidx.startup" />
+92-->[androidx.lifecycle:lifecycle-process:2.6.2] /root/.gradle/caches/8.14.6/transforms/c7d401f03c89a714d52eebe453bc1733/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+93            <meta-data
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+95                android:value="androidx.startup" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+96        </provider>
+97
+98        <receiver
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+99            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+100            android:directBootAware="false"
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+101            android:enabled="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+102            android:exported="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+103            android:permission="android.permission.DUMP" >
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+105                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+106            </intent-filter>
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+108                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+109            </intent-filter>
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+111                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+114                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] /root/.gradle/caches/8.14.6/transforms/d9879b0628a38ed694cebbadd43159e6/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+115            </intent-filter>
+116        </receiver>
+117    </application>
+118
+119</manifest>

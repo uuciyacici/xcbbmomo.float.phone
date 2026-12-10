@@ -28,3 +28,10 @@ tools/weixin-local-assistant/config.txt
 *.ts.net.crt
 *.ts.net.key
 /public/models/world-builder/
+
+# Android signing material must stay outside version control
+*.jks
+*.keystore
+*.jks.base64
+*.keystore.base64
+/signing-output/
